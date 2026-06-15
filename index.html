@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Orbitron:wght@400;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- 3D Environment -->
+    <div class="world">
+        <div class="sky"></div>
+        <div class="grid-floor"></div>
+        <div class="horizon-glow"></div>
+    </div>
+
+    <!-- UI Overlay -->
+    <main class="cyber-stage">
+        <div class="equalizer-container">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <div class="hologram-console">
+            <div class="scanline"></div>
+            <!-- Script targets this H1 -->
+            <h1>Start</h1>
+            <div class="hologram-base"></div>
+        </div>
+
+        <div class="mech-keyboard">
+            <div class="keyboard-row">
+                <div class="key-cap">A</div>
+                <div class="key-cap">F</div>
+                <div class="key-cap">I</div>
+                <div class="key-cap">J</div>
+                <div class="key-cap">K</div>
+                <div class="key-cap">L</div>
+                <div class="key-cap">N</div>
+                <div class="key-cap">R</div>
+                <div class="key-cap">S</div>
+                <div class="key-cap">W</div>
+            </div>
+            <p class="system-status">SYSTEM READY // WAITING FOR INPUT</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
